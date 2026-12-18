@@ -1,0 +1,13 @@
+# Enables the OnCall app and points it at the engine. stackId 5 / orgId 100
+# are the fixed values of every OSS install. ONCALL_API_URL and
+# GRAFANA_INTERNAL_URL are Grafana service variables.
+apiVersion: 1
+apps:
+  - type: grafana-oncall-app
+    org_id: 1
+    disabled: false
+    jsonData:
+      stackId: 5
+      orgId: 100
+      onCallApiUrl: $ONCALL_API_URL
+      grafanaUrl: $GRAFANA_INTERNAL_URL
